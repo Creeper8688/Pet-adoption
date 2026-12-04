@@ -1,0 +1,11 @@
+ID,Name,Species,Age,Size,Energy,Status
+P001,Biscuit,Dog,3,Medium,4,Available
+P002,Mabel,Cat,9,Small,1,Available
+P003,Rocky,Dog,1,Large,5,Available
+P004,Clover,Rabbit,2,Small,2,Available
+P005,Shadow,Cat,0,Small,3,Reserved
+P006,Juno,Dog,8,Large,2,Available
+P007,Pepper,Cat,4,Medium,3,Adopted
+P008,Thumper,Rabbit,0,Small,3,Available
+P009,Ziggy,Dog,5,Small,3,Available
+P010,Olive,Cat,2,Medium,2,Available
